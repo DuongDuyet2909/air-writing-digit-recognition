@@ -1,11 +1,10 @@
-"""
-Luồng chính:
-1. Mở camera và dùng MediaPipe Hands để tìm các mốc bàn tay.
-2. Dùng đầu ngón trỏ như một cây bút để vẽ lên canvas.
-3. Khi nhấn R, tiền xử lý hình vẽ thành ảnh 28x28.
-4. Đưa ảnh vào mô hình CNN đã huấn luyện để nhận dạng chữ số.
 
-"""
+# Luồng chính:
+# 1. Mở camera và dùng MediaPipe Hands để tìm các mốc bàn tay.
+# 2. Dùng đầu ngón trỏ như một cây bút để vẽ lên canvas.
+# 3. Khi nhấn R, tiền xử lý hình vẽ thành ảnh 28x28.
+# 4. Đưa ảnh vào mô hình CNN đã huấn luyện để nhận dạng chữ số.
+
 import cv2 # OpenCV phụ trách camera, xử lý ảnh, vẽ đường và hiển thị cửa sổ.
 import mediapipe as mp # MediaPipe cung cấp mô hình phát hiện và theo dõi 21 landmark của bàn tay.
 import numpy as np # NumPy dùng để tạo canvas, thao tác mảng ảnh và tìm lớp có xác suất lớn nhất.
